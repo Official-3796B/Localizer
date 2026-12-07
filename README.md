@@ -10,7 +10,7 @@
 Thats pretty cool. Just saw the top thingies on someone else github, search it up and boom now we have it. 
 
 # Description
-Distance Sensor based localization. Works with PROS. 
+Distance Sensor based localization. Works with PROS. Rewritten (for clarity and to make it better) upload of the Distance Sensor Localizer used during the 2025-2026 VEX V5 Pushback game and even now in RECF. 
 
 
 # Download
