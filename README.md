@@ -12,8 +12,6 @@ Thats pretty cool. Just saw the top thingies on someone else github, search it u
 # Description
 Distance Sensor based localization. Works with PROS. 
 
-# Disclaimer
-No clue if it works, dont hold me to this. Coded this without a bot. 
 
 # Download
 1. Head to the release tab and download the latest release.
